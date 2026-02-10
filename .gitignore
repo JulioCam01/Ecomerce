@@ -1,0 +1,16 @@
+# Dependencias
+FRONT/node_modules
+BACK/node_modules
+
+# Variables de entorno
+FRONT/.env
+BACK/.env
+
+# Builds
+dist
+build
+
+# Logs (opcional)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
